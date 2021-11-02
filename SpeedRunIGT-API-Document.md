@@ -1,0 +1,46 @@
+# Timer
+## Get a timer
+```java
+InGameTimer.INSTANCE
+```
+## onComplete() (when a defeat ender dradon)
+```java
+InGameTimer.onComplete(igt -> {
+    MinecraftClient.getInstance().player.sendMessage("Cool bro, " + InGameTime.timeToStringFormat(igt.getInGameTime()));
+});
+```
+# Options
+## Add option data
+```java
+public class SampleOption {
+    public static final OptionArgument<Boolean> ANY_PERCENT_MODE = new OptionArgument<Boolean>(new Identifier(SpeedRunIGT.MOD_ID, "any_percent"), true) {
+        @Override
+        public Boolean valueFromString(String string) {
+            return Boolean.parseBoolean(string);
+        }
+
+        @Override
+        public String valueToString(Boolean value) {
+            return Boolean.toString(value);
+        }
+    }.register();
+}
+```
+## Get option data
+```java
+SpeedRunOptions.getOption(SampleOption.ANY_PERCENT_MODE);
+```
+## Set option data
+```java
+SpeedRunOptions.setOption(SampleOption.ANY_PERCENT_MODE, false);
+```
+## Add option button
+```java
+ButtonWidget button = new ButtonWidget(0, 0, 150, 20, new TranslatableText("speedrunigt.option.any_percent_mode").append(": ")
+    .append(SpeedRunOptions.getOption(SampleOption.ANY_PERCENT_MODE) ? ScreenTexts.ON : ScreenTexts.OFF),
+    (ButtonWidget button) -> {
+        SpeedRunOptions.setOption(SampleOption.ANY_PERCENT_MODE, !SpeedRunOptions.getOption(SampleOption.ANY_PERCENT_MODE));
+        button.setMessage(new TranslatableText("speedrunigt.option.any_percent_mode").append(": ").append(SpeedRunOptions.getOption(SampleOption.ANY_PERCENT_MODE) ? ScreenTexts.ON : ScreenTexts.OFF));
+    });
+SpeedRunOptions.addOptionButton(button, new TranslatableText("speedrunigt.option.any_percent_mode.description"));
+```
