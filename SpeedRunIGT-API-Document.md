@@ -23,7 +23,7 @@ public class SampleOption {
         public String valueToString(Boolean value) {
             return Boolean.toString(value);
         }
-    }.register();
+    };
 }
 ```
 ## Get option data
