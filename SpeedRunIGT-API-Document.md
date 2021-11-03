@@ -42,5 +42,5 @@ ButtonWidget button = new ButtonWidget(0, 0, 150, 20, new TranslatableText("spee
         SpeedRunOptions.setOption(SampleOption.ANY_PERCENT_MODE, !SpeedRunOptions.getOption(SampleOption.ANY_PERCENT_MODE));
         button.setMessage(new TranslatableText("speedrunigt.option.any_percent_mode").append(": ").append(SpeedRunOptions.getOption(SampleOption.ANY_PERCENT_MODE) ? ScreenTexts.ON : ScreenTexts.OFF));
     });
-SpeedRunOptions.addOptionButton(button, new TranslatableText("speedrunigt.option.any_percent_mode.description"));
+SpeedRunOptions.addOptionButton((Screen parent) -> button, new TranslatableText("speedrunigt.option.any_percent_mode.description"));
 ```
