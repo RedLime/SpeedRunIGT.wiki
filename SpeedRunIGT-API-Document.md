@@ -1,3 +1,13 @@
+# Implementation
+```gradle
+dependencies {
+    // 1.16.1
+    modImplementation "curse.maven:speedrunigt-538881:3521294"
+    // 1.17.1
+    modImplementation "curse.maven:speedrunigt-538881:3521295"
+}
+```
+
 # Timer
 ## Get a timer
 ```java
