@@ -4,16 +4,16 @@ dependencies {
     // 1.16.1
     modImplementation "curse.maven:speedrunigt-538881:3537650"
     // 1.16.5
-    modImplementation "curse.maven:speedrunigt-538881:3535675"
+    modImplementation "curse.maven:speedrunigt-538881:3537651"
     // 1.17.1
-    modImplementation "curse.maven:speedrunigt-538881:3535676"
+    modImplementation "curse.maven:speedrunigt-538881:3537653"
 }
 ```
 
 # Timer
 ## Get a timer
 ```java
-InGameTimer.INSTANCE
+InGameTimer timer = InGameTimer.getInstance();
 ```
 ## onComplete() (when a defeat ender dradon)
 ```java
