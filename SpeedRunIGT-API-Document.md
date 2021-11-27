@@ -2,11 +2,11 @@
 ```gradle
 dependencies {
     // 1.16.1
-    modImplementation "curse.maven:speedrunigt-538881:3538327"
+    modImplementation "curse.maven:speedrunigt-538881:3538360"
     // 1.16.5
-    modImplementation "curse.maven:speedrunigt-538881:3538328"
+    modImplementation "curse.maven:speedrunigt-538881:3538361"
     // 1.17.1
-    modImplementation "curse.maven:speedrunigt-538881:3538329"
+    modImplementation "curse.maven:speedrunigt-538881:3538362"
 }
 ```
 
