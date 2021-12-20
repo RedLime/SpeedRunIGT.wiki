@@ -1,5 +1,14 @@
 # Implementation
 ```gradle
+repositories {
+	maven {
+		url "https://www.cursemaven.com"
+		content {
+			includeGroup "curse.maven"
+		}
+	}
+}
+
 dependencies {
     // 1.16.1
     modImplementation "curse.maven:speedrunigt-538881:3548515"
