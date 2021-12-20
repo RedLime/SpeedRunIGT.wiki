@@ -26,7 +26,7 @@ dependencies {
 ```java
 InGameTimer timer = InGameTimer.getInstance();
 ```
-## onComplete() (when a defeat ender dradon)
+## onComplete() (when a complete the category run)
 ```java
 InGameTimer.onComplete(igt -> {
     MinecraftClient.getInstance().player.sendMessage("Cool bro, " + InGameTime.timeToStringFormat(igt.getInGameTime()));
