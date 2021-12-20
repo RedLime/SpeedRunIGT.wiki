@@ -10,14 +10,18 @@ repositories {
 }
 
 dependencies {
+    // 1.14.4
+    modImplementation "curse.maven:speedrunigt-538881:3573970"
+    // 1.15.2
+    modImplementation "curse.maven:speedrunigt-538881:3573971"
     // 1.16.1
-    modImplementation "curse.maven:speedrunigt-538881:3548515"
+    modImplementation "curse.maven:speedrunigt-538881:3573973"
     // 1.16.5
-    modImplementation "curse.maven:speedrunigt-538881:3548516"
+    modImplementation "curse.maven:speedrunigt-538881:3573975"
     // 1.17.1
-    modImplementation "curse.maven:speedrunigt-538881:3548517"
+    modImplementation "curse.maven:speedrunigt-538881:3573976"
     // 1.18
-    modImplementation "curse.maven:speedrunigt-538881:3548518"
+    modImplementation "curse.maven:speedrunigt-538881:3573977"
 }
 ```
 
