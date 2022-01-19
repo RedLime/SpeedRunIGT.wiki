@@ -1,27 +1,16 @@
 # Implementation
 ```gradle
 repositories {
-	maven {
-		url "https://www.cursemaven.com"
-		content {
-			includeGroup "curse.maven"
-		}
-	}
+	maven { url 'https://jitpack.io' }
 }
 
 dependencies {
-    // 1.14.4
-    modImplementation "curse.maven:speedrunigt-538881:3573970"
-    // 1.15.2
-    modImplementation "curse.maven:speedrunigt-538881:3573971"
-    // 1.16.1
-    modImplementation "curse.maven:speedrunigt-538881:3573973"
-    // 1.16.5
-    modImplementation "curse.maven:speedrunigt-538881:3573975"
-    // 1.17.1
-    modImplementation "curse.maven:speedrunigt-538881:3573976"
-    // 1.18
-    modImplementation "curse.maven:speedrunigt-538881:3573977"
+    //implementation 'com.github.RedLime:SpeedRunIGT:{minecraft_version}-SNAPSHOT'
+    implementation 'com.github.RedLime:SpeedRunIGT:1.16.1-SNAPSHOT'
+
+    //for legacy versions
+    //implementation 'com.github.RedLime:SpeedRunIGT:legacy~{minecraft_version}-SNAPSHOT'
+    implementation 'com.github.RedLime:SpeedRunIGT:legacy~1.16.5-SNAPSHOT'
 }
 ```
 
