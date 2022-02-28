@@ -61,6 +61,25 @@ Result :
 ![image](https://user-images.githubusercontent.com/25276450/155961872-365b2bde-b307-4249-9764-775a0b8a8d98.png)
 
 Note! In the development environment, the SpeedRunIGT strings are not displayed normally. but "In the development environment" only.
+## Modify run's end timing of custom category 
+```java
+@Mixin(ClientWorld.class)
+public class ClientWorldMixin {
+    @Inject(method = "updateListeners", at = @At("TAIL"))
+    public void onBlockUpdate(BlockPos pos, BlockState oldState, BlockState newState, int flags, CallbackInfo ci) {
+        // Get a timer
+        InGameTimer timer = InGameTimer.getInstance();
+
+        // Check has player selected the your category and the timer is running
+        if (timer.getCategory() == BreakBeehiveImpl.BREAK_BEEHIVE_CATEGORY && timer.isPlaying()) {
+            if (flags == 11 && newState.getBlock() == Blocks.AIR && oldState.getBlock() instanceof BeehiveBlock) {
+                // Stop the timer
+                InGameTimer.complete();
+            }
+        }
+    }
+}
+```
 ## Add custom option button
 ```java
 public class BreakBeehiveImpl implements SpeedRunIGTApi {
