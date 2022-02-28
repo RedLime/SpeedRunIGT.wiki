@@ -33,7 +33,7 @@ InGameTimer.onComplete(igt -> {
     MinecraftClient.getInstance().player.sendMessage("Cool bro, " + InGameTime.timeToStringFormat(igt.getInGameTime()));
 });
 ```
-# SpeedRunIGTApi Examples
+# SpeedRunIGTApi Examples for Extensions
 ## Add entrypoint for SpeedRunIGTApi
 in `fabric.mod.json`
 ```json
@@ -97,3 +97,6 @@ Result :
 ![image](https://user-images.githubusercontent.com/25276450/155962532-5ecdd0fa-6c48-4c0c-9ccd-103851ec03b1.png)
 
 Note! In the development environment, the SpeedRunIGT strings are not displayed normally. but "In the development environment" only.
+
+## Example Extension Mod
+- [BreakBeehive](https://github.com/RedLime/BreakBeehiveExtension/)
