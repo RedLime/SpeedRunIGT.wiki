@@ -14,6 +14,14 @@ dependencies {
 }
 ```
 
+in `fabric.mod.json`
+```json
+  "depends": {
+    "minecraft": "...",
+    "speedrunigt": ">=7.0"
+  }
+```
+
 # Timer
 ## Get a timer
 ```java
@@ -25,41 +33,48 @@ InGameTimer.onComplete(igt -> {
     MinecraftClient.getInstance().player.sendMessage("Cool bro, " + InGameTime.timeToStringFormat(igt.getInGameTime()));
 });
 ```
-# Options
-## Add option data
+# SpeedRunIGTApi
+## Add entrypoint for SpeedRunIGTApi
+in `fabric.mod.json`
+```json
+  ...
+  "entrypoints": {
+    ...
+    "speedrunigt": [
+      "com.redlimerl.mcsr.breakbeehive.BreakBeehiveImpl"
+    ]
+  },
+```
+## Add custom category
 ```java
-public class SampleOption {
-    public static final OptionArgument<Boolean> ANY_PERCENT_MODE = new OptionArgument<Boolean>(new Identifier(SpeedRunIGT.MOD_ID, "any_percent"), true) {
-        @Override
-        public Boolean valueFromString(String string) {
-            return Boolean.parseBoolean(string);
-        }
+public class BreakBeehiveImpl implements SpeedRunIGTApi {
+    public static final RunCategory BREAK_BEEHIVE_CATEGORY =
+            new RunCategory("break_beehive", "mc_juice/full_game#Break_Beenest", "Break Beehive");
+    @Override
+    public RunCategory registerCategory() {
+        return BREAK_BEEHIVE_CATEGORY;
+    }
+}
+```
+Result :
 
-        @Override
-        public String valueToString(Boolean value) {
-            return Boolean.toString(value);
-        }
-    };
+![image](https://user-images.githubusercontent.com/25276450/155961872-365b2bde-b307-4249-9764-775a0b8a8d98.png)
+
+Note! In the development environment, the SpeedRunIGT strings are not displayed normally, but "In the development environment" only.
+## Add custom option button
+```java
+public class BreakBeehiveImpl implements SpeedRunIGTApi {
+    @Override
+    public OptionButtonFactory createOptionButton() {
+        return screen -> new OptionButtonFactory.Builder()
+                .setToolTip(() -> "Test Option Button Tooltip!")
+                .setCategory("My category")
+                .setButtonWidget(new ButtonWidget(0, 0, 150, 20, new LiteralText("Test Button"), button -> {}));
+    }    
 }
 ```
-## Get option data
-```java
-SpeedRunOptions.getOption(SampleOption.ANY_PERCENT_MODE);
-```
-## Set option data
-```java
-SpeedRunOptions.setOption(SampleOption.ANY_PERCENT_MODE, false);
-```
-## Add option button
-```java
-@Override
-public void onInitializeClient() {
-    ButtonWidget button = new ButtonWidget(0, 0, 150, 20, new TranslatableText("speedrunigt.option.any_percent_mode").append(": ")
-        .append(SpeedRunOptions.getOption(SampleOption.ANY_PERCENT_MODE) ? ScreenTexts.ON : ScreenTexts.OFF),
-        (ButtonWidget button) -> {
-            SpeedRunOptions.setOption(SampleOption.ANY_PERCENT_MODE, !SpeedRunOptions.getOption(SampleOption.ANY_PERCENT_MODE));
-            button.setMessage(new TranslatableText("speedrunigt.option.any_percent_mode").append(": ").append(SpeedRunOptions.getOption(SampleOption.ANY_PERCENT_MODE) ? ScreenTexts.ON : ScreenTexts.OFF));
-    });
-    SpeedRunOptions.addOptionButton((Screen parent) -> button, new TranslatableText("speedrunigt.option.any_percent_mode.description"));
-}
-```
+Result :
+
+![image](https://user-images.githubusercontent.com/25276450/155962532-5ecdd0fa-6c48-4c0c-9ccd-103851ec03b1.png)
+
+Note! In the development environment, the SpeedRunIGT strings are not displayed normally, but "In the development environment" only.
