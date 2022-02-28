@@ -33,7 +33,7 @@ InGameTimer.onComplete(igt -> {
     MinecraftClient.getInstance().player.sendMessage("Cool bro, " + InGameTime.timeToStringFormat(igt.getInGameTime()));
 });
 ```
-# SpeedRunIGTApi
+# SpeedRunIGTApi Examples
 ## Add entrypoint for SpeedRunIGTApi
 in `fabric.mod.json`
 ```json
