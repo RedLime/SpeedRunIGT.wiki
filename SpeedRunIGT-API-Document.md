@@ -99,4 +99,4 @@ Result :
 Note! In the development environment, the SpeedRunIGT strings are not displayed normally. but "In the development environment" only.
 
 ## Example Extension Mod
-- [BreakBeehive](https://github.com/RedLime/BreakBeehiveExtension/)
+- [BreakBeeNest](https://github.com/RedLime/BreakBeeNestExtension)
