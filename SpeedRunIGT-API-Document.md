@@ -5,12 +5,12 @@ repositories {
 }
 
 dependencies {
-    //modImplementation 'com.github.RedLime:SpeedRunIGT:{minecraft_version}-SNAPSHOT'
-    modImplementation 'com.github.RedLime:SpeedRunIGT:1.16.1-SNAPSHOT'
+    //modImplementation "com.github.RedLime:SpeedRunIGT:${project.minecraft_version}-SNAPSHOT"
+    modImplementation "com.github.RedLime:SpeedRunIGT:1.16.1-SNAPSHOT"
 
-    //for legacy versions
-    //modImplementation 'com.github.RedLime:SpeedRunIGT:LTS~{minecraft_version}-SNAPSHOT'
-    modImplementation 'com.github.RedLime:SpeedRunIGT:LTS~1.16.5-SNAPSHOT'
+    //for LTS versions
+    //modImplementation "com.github.RedLime:SpeedRunIGT:LTS~${project.minecraft_version}-SNAPSHOT"
+    modImplementation "com.github.RedLime:SpeedRunIGT:LTS~1.16.5-SNAPSHOT"
 }
 ```
 
