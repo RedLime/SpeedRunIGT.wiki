@@ -1,0 +1,56 @@
+## What is 'Personal Records' for SpeedRunIGT?
+When a user complete a run, some information of the run is saved in a specific directory. 
+
+Yeah, it is 'Personal Records'.
+
+## Which directory is it saved in?
+- Windows : `C:/Users/USER_NAME/records`
+- MacOS : `/Users/USER_NAME/records`
+- Linux : `/home/USERNAME/records`
+
+## Guide for properties
+> Version of Minecraft
+- `mc_version`: String
+***
+> Version of SpeedRunIGT
+- `speedrunigt_version`: String
+***
+> Value of Category ID
+- `category`: String
+***
+> Value of whether this is a co-op run
+- `is_coop`: Boolean
+***
+> Value of whether this is a hardcore run
+- `is_hardcore`: Boolean
+***
+> Value of whether IGT is counted by LiveSplit method (Player's ticks in statistic)
+- `is_legacy_igt`: Boolean
+***
+> Milliseconds of the time run has completed
+- `date`: Number (Long)
+***
+> Milliseconds of the In-Game Time(IGT), but with final auto-retimed
+- `retimed_igt`: Number
+***
+> Milliseconds of the In-Game Time(IGT)
+- `final_igt`: Number
+***
+> Milliseconds of the Real Time Attack(RTA)
+- `final_rta`: Number
+***
+> An array of some timelines
+- `timeline`: Array
+  ***
+  > Timeline name
+  - `name`: String
+  ***
+  > Milliseconds of the In-Game Time(IGT)
+  - `igt`: Number
+  ***
+  > Milliseconds of the Real Time Attack(RTA)
+  - `rta`: Number
+***
+> The stats object of the players in the world. For more information, see the [Minecraft Wiki](https://minecraft.fandom.com/wiki/Statistics#Storage).
+- `stats`: Object
+***
