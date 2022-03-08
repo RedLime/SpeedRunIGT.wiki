@@ -15,7 +15,7 @@ Yeah, it is 'Personal Records'.
 > Version of SpeedRunIGT
 - `speedrunigt_version`: String
 ***
-> Value of Category ID
+> Value of [Category ID](https://github.com/RedLime/SpeedRunIGT/wiki/Category-IDs-Document)
 - `category`: String
 ***
 > Value of whether this is a co-op run
