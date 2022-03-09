@@ -18,6 +18,9 @@ Yeah, it is 'Personal Records'.
 > Value of [Category ID](https://github.com/RedLime/SpeedRunIGT/wiki/Category-IDs-Document)
 - `category`: String
 ***
+> Value of whether this run is completed
+- `is_completed`: Boolean
+***
 > Value of whether this is a co-op run
 - `is_coop`: Boolean
 ***
@@ -26,6 +29,9 @@ Yeah, it is 'Personal Records'.
 ***
 > Value of whether IGT is counted by LiveSplit method (Player's ticks in statistic)
 - `is_legacy_igt`: Boolean
+***
+> Value of world name
+- `world_name`: String
 ***
 > Milliseconds of the time run has completed
 - `date`: Number (Long)
@@ -50,6 +56,30 @@ Yeah, it is 'Personal Records'.
   ***
   > Milliseconds of the Real Time Attack(RTA)
   - `rta`: Number
+***
+> An array of achieved advancements and criteria
+- `advancements`: Object
+  ***
+  > ID of Advancement.
+  - Key: String
+    ***
+    > Completed criteria list in advancement, sometimes this parameter will be not exist.
+    - `criteria`: Object
+      ***
+      > Milliseconds of the In-Game Time(IGT)
+      - `igt`: Number
+      ***
+      > Milliseconds of the Real Time Attack(RTA)
+      - `rta`: Number
+    ***
+    > Value of whether it is completed advancement
+    - `complete`: Boolean
+    ***
+    > Milliseconds of the In-Game Time(IGT), but if `complete` is `false`, always `0`. 
+    - `igt`: Number
+    ***
+    > Milliseconds of the Real Time Attack(RTA), but if `complete` is `false`, always `0`. 
+    - `rta`: Number
 ***
 > The stats object of the players in the world. For more information, see the [Minecraft Wiki](https://minecraft.fandom.com/wiki/Statistics#Storage).
 - `stats`: Object
