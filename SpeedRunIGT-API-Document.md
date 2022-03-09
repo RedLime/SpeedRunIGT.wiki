@@ -29,6 +29,13 @@ InGameTimer.onComplete(igt -> {
     MinecraftClient.getInstance().player.sendMessage("Cool bro, " + InGameTime.timeToStringFormat(igt.getInGameTime()));
 });
 ```
+## tryInsertNewTimeline() (insert your custom timeline)
+```java
+# Example method
+public void onPlayerDeath() {
+    InGameTimer.getInstance().tryInsertNewTimeline("death");
+}
+```
 # SpeedRunIGTApi Examples for Extensions
 ## Add entrypoint for SpeedRunIGTApi
 in `fabric.mod.json`
