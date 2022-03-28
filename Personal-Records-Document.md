@@ -7,6 +7,7 @@ Yeah, it is 'Personal Records'.
 - Windows : `C:/Users/USER_NAME/records`
 - MacOS : `/Users/USER_NAME/records`
 - Linux : `/home/USERNAME/records`
+it is same as `user.home` java system property
 
 ## Guide for properties
 > Version of Minecraft
@@ -47,6 +48,10 @@ Yeah, it is 'Personal Records'.
 ***
 > Milliseconds of the Real Time Attack(RTA)
 - `final_rta`: Number
+***
+> The time(RTA) the player recently opened the lan server
+> If the player hasn't opened the lan server, it is `null`
+- `open_lan`: Number or `null`
 ***
 > An array of some timelines
 - `timeline`: Array
