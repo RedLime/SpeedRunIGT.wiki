@@ -18,6 +18,9 @@ Yeah, it is 'Personal Records'.
 > Value of [Category ID](https://github.com/RedLime/SpeedRunIGT/wiki/Category-IDs-Document)
 - `category`: String
 ***
+> Value of Run type. there is 3 String values, `random_seed`, `set_seed` and `old_world`.
+- `run_type`: String
+***
 > Value of whether this run is completed
 - `is_completed`: Boolean
 ***
