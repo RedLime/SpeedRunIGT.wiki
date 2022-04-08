@@ -167,7 +167,7 @@ In the below case, the conditions is correct if (you have a diamond and killed 1
 If you have done with this format file, save or insert the file with the `.json` extension in the directory [I mentioned before.](#where-is-the-directory-for-custom-categories)\
 and then run your client!
 
-## Example Custom Category Files
+# Example Custom Category Files
 - [Category Files](https://github.com/RedLime/SpeedRunIGT/wiki/Example-Custom-Categories)
 <details>
 <summary style="cursor: pointer;">Example (<a href="https://cdn.discordapp.com/attachments/961857185019727882/961858902146822154/sample_your_category.json" target="_blank">Download File</a>)</summary>
