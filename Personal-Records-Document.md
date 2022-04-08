@@ -80,6 +80,9 @@ it is same as `user.home` java system property
       > Milliseconds of the Real Time Attack(RTA)
       - `rta`: Number
     ***
+    > Value of whether it is advancement or recipe
+    - `is_advancement`: Boolean
+    ***
     > Value of whether it is completed advancement
     - `complete`: Boolean
     ***
