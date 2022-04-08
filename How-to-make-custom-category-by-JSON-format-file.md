@@ -164,7 +164,7 @@ In the below case, the conditions is correct if (you have a diamond and killed 1
 ```
 
 ## Add Custom Category
-If you have done with this format file, save or insert the file with the `.json` extension in the directory I mentioned before.\
+If you have done with this format file, save or insert the file with the `.json` extension in the directory [I mentioned before.](#where-is-the-directory-for-custom-categories)\
 and then run your client!
 
 ## Example Custom Category Files
