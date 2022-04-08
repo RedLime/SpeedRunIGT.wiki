@@ -1,4 +1,4 @@
-#### If you have your custom category, please send it to RedLime#0817(Discord). I'll add that with the credit on this page.
+##### If you have your custom category, please send it to RedLime#0817(Discord). I'll add that with the credit on this page.
 
 <details>
 <summary style="cursor: pointer;">Obtain Diamond (<a href="https://cdn.discordapp.com/attachments/961857185019727882/961863273010040842/obtain_diamond.json" target="_blank">Download File</a>)</summary>
