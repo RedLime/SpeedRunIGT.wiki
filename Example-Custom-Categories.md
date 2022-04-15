@@ -14,3 +14,5 @@ download file(s) and put in categories folder(directory)
 - [Obtain Emerald](https://cdn.discordapp.com/attachments/961857185019727882/961863272624189480/obtain_emerald.json)
 - [All Wool](https://cdn.discordapp.com/attachments/961857185019727882/962618427833462854/all_wools.json) by Rubikgamer 9
 - [All Buckets](https://github.com/RedLime/AllBucketsExtension/releases/tag/1.0)
+- [Obtain Golden Apple](https://cdn.discordapp.com/attachments/961857185019727882/964344939494379570/obtain_golden_apple.json) by Bastian
+- [Obtain Cake](https://cdn.discordapp.com/attachments/961857185019727882/964344939645382706/obtain_cake.json) by Bastian
