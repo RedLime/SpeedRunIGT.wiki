@@ -4,9 +4,11 @@ When a user complete a run, some information of the run is saved in a specific d
 Yeah, it is 'Personal Records'.
 
 ## Which directory is it saved in?
-- Windows : `C:/Users/USER_NAME/records`
-- MacOS : `/Users/USER_NAME/records`
-- Linux : `/home/USERNAME/records`
+- All : `WORLD_DIRECTORY/speedrunigt/records.json`
+
+- Windows : `C:/Users/USER_NAME/records/UUID.json`
+- MacOS : `/Users/USER_NAME/records/UUID.json`
+- Linux : `/home/USERNAME/records/UUID.json`
 it is same as `user.home` java system property
 
 ## Guide for properties
