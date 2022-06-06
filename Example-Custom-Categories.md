@@ -4,9 +4,9 @@ Required SpeedRunIGT 9.0+\
 download file(s) and put in categories folder(directory)
 
 > Categories folder(directory) location
-- Windows : `C:/Users/USER_NAME/categories`
-- MacOS : `/Users/USER_NAME/categories`
-- Linux : `/home/USER_NAME/categories`
+- Windows : `C:/Users/USER_NAME/speedrunigt/categories`
+- MacOS : `/Users/USER_NAME/speedrunigt/categories`
+- Linux : `/home/USER_NAME/speedrunigt/categories`
 
 ## Downloads
 - [Obtain Diamond](https://cdn.discordapp.com/attachments/961857185019727882/961863273010040842/obtain_diamond.json)
