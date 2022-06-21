@@ -27,6 +27,7 @@ Base format :
 {
   "type": String,
   "name": String,
+  "version: String (Optional),
   ...
 }
 ```
@@ -48,7 +49,10 @@ The minecraft version string for the category. You can put a specific version or
 The speedrun.com url of category that "More" button of Timer Categories option.
   - Example : `mcce#Obtain_Item` -> Result URL : `https://speedrun.com/mcce#Obtain_Item`
 - `conditions`:
-check the above
+  - `version`:
+The version of Minecraft to apply the condition to. This is optional and will be applies to all versions if not present. same format with `version` in category.
+
+otherwise is check the below
 
 ## Condition types
 SpeedRunIGT have 4 types of condition for the custom category.\
