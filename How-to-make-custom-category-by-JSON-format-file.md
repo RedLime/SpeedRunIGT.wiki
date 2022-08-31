@@ -84,6 +84,7 @@ Condition format :
   "item_id": String, (BUT in Pre 1.8, it is Integer)
   "item_amount": Integer, [Optional]
   "item_data": Integer [Optional]
+  "item_nbt": String [Optional]
 }
 ```
 - `name`:
@@ -95,6 +96,8 @@ But Pre 1.8 does use integers instead of string, so you need to set integers for
 The number of items that the player should have.
 - `item_data`: [Optional. default: `0`]
 The data(damage) of items that the player should have.
+- `item_nbt`: [Optional. default: `(EMPTY STRING)`]
+The nbt tag of items that the player should have. it must be JSON string.
 
 ### `player_stat`
 It is trigger when the player's statistics are updated on the server.\
