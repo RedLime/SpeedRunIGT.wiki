@@ -96,7 +96,7 @@ But Pre 1.8 does use integers instead of string, so you need to set integers for
 The number of items that the player should have.
 - `item_data`: [Optional. default: `0`]
 The data(damage) of items that the player should have.
-- `item_nbt`: [Optional. default: `(EMPTY STRING)`]
+- `item_tag`: [Optional. default: `(EMPTY STRING)`]
 The nbt tag of items that the player should have. it must be JSON string.
 
 ### `player_stat`
