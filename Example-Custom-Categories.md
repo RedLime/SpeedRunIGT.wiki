@@ -17,3 +17,4 @@ download file(s) and put in categories folder(directory)
 - [Obtain Golden Apple](https://cdn.discordapp.com/attachments/961857185019727882/964344939494379570/obtain_golden_apple.json) by Bastian
 - [Obtain Cake](https://cdn.discordapp.com/attachments/961857185019727882/964344939645382706/obtain_cake.json) by Bastian
 - [Postmortal](https://cdn.discordapp.com/attachments/961857185019727882/988994800978124851/postmortal.json) by Bastian
+- [Bullseye](https://cdn.discordapp.com/attachments/961857185019727882/1020894062523449365/bullseye.json) by BSRF
