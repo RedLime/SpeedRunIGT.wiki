@@ -85,6 +85,7 @@ Condition format :
   "item_amount": Integer, [Optional]
   "item_data": Integer [Optional]
   "item_nbt": String [Optional]
+  "strict_mode": Boolean [Optional]
 }
 ```
 - `name`:
@@ -98,6 +99,9 @@ The number of items that the player should have.
 The data(damage) of items that the player should have.
 - `item_tag`: [Optional. default: `(EMPTY STRING)`]
 The nbt tag of items that the player should have. it must be JSON string.
+- `strict_mode`: [Optional. default: `true`]
+This means that all `obtain_item` in the same condition array must be included in your inventory for the condition to be `complete`.\
+if you set to `false` this parameter, If you have obtained the item at least once, the condition will be `complete` even if you don't have that item at the end.
 
 ### `player_stat`
 It is trigger when the player's statistics are updated on the server.\
