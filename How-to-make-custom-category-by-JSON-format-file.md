@@ -8,6 +8,7 @@ in this document explains how to add a custom categories using a JSON format fil
 - Windows : `C:\Users\USER_NAME\speedrunigt\categories`
 - MacOS : `/Users/USER_NAME/speedrunigt/categories`
 - Linux : `/home/USER_NAME/speedrunigt/categories`
+
 it is same as `user.home` java system property
 
 # Make your custom category
