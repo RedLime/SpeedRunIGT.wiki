@@ -39,6 +39,12 @@ it is same as `user.home` java system property
 > Value of world name
 - `world_name`: String
 ***
+> Value of whether world is allowed cheat
+- `is_cheat_allowed`: Boolean
+***
+> Value of world default gamemode ID, `0` is survival, `1` is creative, `2` is adventure
+- `default_gamemode`: Integer
+***
 > Milliseconds of the time run has completed
 - `date`: Number (Long)
 ***
