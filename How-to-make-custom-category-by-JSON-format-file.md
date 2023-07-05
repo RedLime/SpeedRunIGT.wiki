@@ -142,7 +142,7 @@ The name of the category condition. When the condition is completed, it will be 
 Custom Category Conditions supports OR/AND conditioners similar to Minecraft datapacks.\
 
 Not too hard!\
-In the below case, the conditions is correct if (you have a diamond and killed 10 or more slimes) or (complete the `end/root` advancement):
+In the below case, the conditions is correct if (you have a diamond and killed 10+ slimes) or (complete the `end/root` advancement):
 ```
 ...
 "conditions": [
